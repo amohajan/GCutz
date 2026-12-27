@@ -1,5 +1,11 @@
+# These lines override anything saved in Netlify's own build settings,
+# including an older "npm run build" command from a Next.js version of the site.
 [build]
+  command = "echo 'No build step needed'"
   publish = "public"
+
+[build.environment]
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
 
 [functions]
   directory = "netlify/functions"
