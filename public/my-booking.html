@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My booking | G-Cutz Saloon</title>
+  <meta name="description" content="Look up or cancel your chair booking.">
+  <meta name="theme-color" content="#7a1626">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/assets/my-booking.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="/">G-Cutz Saloon</a>
+    <nav aria-label="Main"><a href="/book">Book a chair</a><a href="/shop">Shop products</a><a href="/my-booking" aria-current="page">My booking</a></nav>
+  </header>
+  <main id="main">
+    <div class="wrap page narrow">
+      <h1>My booking</h1>
+      <p class="lead">Enter the code from your confirmation and the email you booked with.</p>
+      <form id="form" class="form">
+        <label>Booking code<input name="code" required maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <button class="btn">Find my booking</button>
+        <p class="msg" role="alert"></p>
+      </form>
+      <div id="result" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="checker" aria-hidden="true"></div>
+    <div class="wrap foot-in">
+      <p class="logo">G-Cutz Saloon</p>
+      <p><span data-shop="street">220 N Broad Street</span><br><span data-shop="city">Lansdale, PA</span></p>
+      <p><a data-shop="phone"></a><br><a data-shop="email"></a></p>
+      <p><a href="/owner">Owner sign in</a></p>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Booking and the shop need JavaScript turned on.</p></noscript>
+</body>
+</html>

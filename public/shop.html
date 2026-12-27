@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop products | G-Cutz Saloon</title>
+  <meta name="description" content="Pomade, beard oil, shave cream and barber tools from G-Cutz Saloon in Lansdale, PA.">
+  <meta name="theme-color" content="#7a1626">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/assets/shop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="/">G-Cutz Saloon</a>
+    <nav aria-label="Main"><a href="/book">Book a chair</a><a href="/shop" aria-current="page">Shop products</a><a href="/my-booking">My booking</a></nav>
+  </header>
+  <main id="main">
+    <div class="wrap page" id="store">
+      <h1>Shop products</h1>
+      <p class="lead">Reserve online, then pick up and pay at the shop.</p>
+      <div class="shop-grid">
+        <div id="products" class="products"><p>Loading products…</p></div>
+        <aside class="ticket" id="bag" aria-label="Your bag">
+          <h2>Your bag</h2>
+          <div id="lines"></div>
+          <form id="form" class="form" hidden>
+          <label>Full name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label>
+          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <button class="btn">Reserve for pickup</button>
+          <p class="msg" role="alert"></p>
+          </form>
+        </aside>
+      </div>
+      <a class="bagbar" id="bagbar" href="#bag" hidden></a>
+    </div>
+    <div class="wrap page narrow" id="done" hidden tabindex="-1"></div>
+  </main>
+  <footer class="foot">
+    <div class="checker" aria-hidden="true"></div>
+    <div class="wrap foot-in">
+      <p class="logo">G-Cutz Saloon</p>
+      <p><span data-shop="street">220 N Broad Street</span><br><span data-shop="city">Lansdale, PA</span></p>
+      <p><a data-shop="phone"></a><br><a data-shop="email"></a></p>
+      <p><a href="/owner">Owner sign in</a></p>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Booking and the shop need JavaScript turned on.</p></noscript>
+</body>
+</html>

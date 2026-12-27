@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a chair | G-Cutz Saloon</title>
+  <meta name="description" content="See which barber chairs are free and book one at G-Cutz Saloon in Lansdale, PA.">
+  <meta name="theme-color" content="#7a1626">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="module" src="/assets/book.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="logo" href="/">G-Cutz Saloon</a>
+    <nav aria-label="Main"><a href="/book" aria-current="page">Book a chair</a><a href="/shop">Shop products</a><a href="/my-booking">My booking</a></nav>
+  </header>
+  <main id="main">
+    <div class="wrap page" id="booking">
+      <h1>Book a chair</h1>
+      <fieldset class="plans"><legend>How long do you need it?</legend><div id="plans"></div></fieldset>
+      <p class="hint">Need it for a year? <a href="/#yearly">Contact the owner</a>.</p>
+      <div class="book-grid">
+        <section aria-labelledby="board-title">
+          <div class="controls">
+            <label id="hours-wrap">Hours<select id="hours"></select></label>
+            <label><span id="date-label">Date</span><input id="date" type="date" required></label>
+            <div class="step"><button type="button" class="btn alt" id="prev">Earlier</button><button type="button" class="btn alt" id="next">Later</button></div>
+          </div>
+          <h2 id="board-title"></h2>
+          <p class="legend"><span class="k free"></span>Free <span class="k taken"></span>Taken <span class="k short"></span>Gap too short <span class="k sel"></span>Your pick</p>
+          <div id="board" class="grid-board"></div>
+          <p id="board-msg" class="msg" role="status"></p>
+        </section>
+        <aside class="ticket" aria-label="Your booking">
+          <h2>Your booking</h2>
+          <div id="summary"></div>
+          <form id="form" class="form" hidden>
+          <label>Full name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required maxlength="40"></label>
+          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <label>Note for the shop (optional)<textarea name="notes" rows="2" maxlength="500"></textarea></label>
+          <button class="btn">Book this chair</button>
+          <p class="msg" role="alert"></p>
+          </form>
+        </aside>
+      </div>
+    </div>
+    <div class="wrap page narrow" id="done" hidden tabindex="-1"></div>
+  </main>
+  <footer class="foot">
+    <div class="checker" aria-hidden="true"></div>
+    <div class="wrap foot-in">
+      <p class="logo">G-Cutz Saloon</p>
+      <p><span data-shop="street">220 N Broad Street</span><br><span data-shop="city">Lansdale, PA</span></p>
+      <p><a data-shop="phone"></a><br><a data-shop="email"></a></p>
+      <p><a href="/owner">Owner sign in</a></p>
+    </div>
+  </footer>
+  <noscript><p class="wrap">Booking and the shop need JavaScript turned on.</p></noscript>
+</body>
+</html>
