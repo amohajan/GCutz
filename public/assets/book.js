@@ -92,9 +92,7 @@ function render() {
   $("#board-title").textContent = isPeriod()
     ? `${niceDate(state.date)} through ${niceDate(lastDay())}`
     : niceDate(state.date, { weekday: "long", month: "long", day: "numeric" });
-  document.querySelector(".k.short").hidden = isPeriod();
-  const legendShort = document.querySelector(".k.short").nextSibling;
-  legendShort.textContent = isPeriod() ? "" : "Gap too short or past ";
+  $("#k-short").hidden = isPeriod();
 
   const focus = document.activeElement?.dataset?.key;
   const board = $("#board");
@@ -108,7 +106,7 @@ function render() {
   drawSummary();
 }
 const chairs = () => Array.from({ length: CHAIR_COUNT }, (_, i) => i + 1);
-const chairName = (c) => h("b", {}, h("i", { class: `sw p${c}`, "aria-hidden": "true" }), h("span", {}, h("span", { class: "word" }, "Chair "), String(c)));
+const chairName = (c) => h("b", {}, h("span", {}, h("span", { class: "word" }, "Chair "), String(c)));
 
 function drawHours(board) {
   const cols = `--n:${HOURS.length}`;
@@ -181,7 +179,7 @@ function drawSummary() {
   $("#form").hidden = !p;
   if (!p) return $("#summary").replaceChildren(h("p", {}, isPeriod() ? "Pick a chair that's free for the whole time." : "Pick a free hour on the board to start."));
   const s = planBooking(request(p.startHour));
-  $("#summary").replaceChildren(h("i", { class: `sw p${p.chair}`, "aria-hidden": "true" }), facts([["Chair", String(p.chair)], ["Rental", planLabel(state.plan)], ["When", niceSpan(s.start, s.end)], ["Price", money(s.price)]]),
+  $("#summary").replaceChildren(facts([["Chair", String(p.chair)], ["Rental", planLabel(state.plan)], ["When", niceSpan(s.start, s.end)], ["Price", money(s.price)]]),
     h("p", {}, "Pay at the shop. Bring your own tools."));
 }
 

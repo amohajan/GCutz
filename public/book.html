@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book a chair | G-Cutz Saloon</title>
   <meta name="description" content="See which barber chairs are free and book one at G-Cutz Saloon in Lansdale, PA.">
-  <meta name="theme-color" content="#f5ae1c">
+  <meta name="theme-color" content="#f6df78">
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/assets/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
   <script type="module" src="/assets/book.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
-    <a class="logo" href="/">G-Cutz Saloon</a>
+    <a class="logo" href="/">g-cutz saloon</a>
     <nav aria-label="Main"><a href="/book" aria-current="page">Book a chair</a><a href="/shop">Shop products</a><a href="/my-booking">My booking</a></nav>
   </header>
   <main id="main">
@@ -30,7 +30,7 @@
             <div class="step"><button type="button" class="btn alt" id="prev">Earlier</button><button type="button" class="btn alt" id="next">Later</button></div>
           </div>
           <h2 id="board-title"></h2>
-          <p class="legend"><span class="k free"></span>Free <span class="k taken"></span>Taken <span class="k short"></span>Gap too short <span class="k sel"></span>Your pick</p>
+          <p class="legend"><span><i class="k free"></i>Free</span><span><i class="k taken"></i>Taken</span><span id="k-short"><i class="k short"></i>Gap too short or past</span><span><i class="k sel"></i>Your pick</span></p>
           <div id="board" class="grid-board"></div>
           <p id="board-msg" class="msg" role="status"></p>
         </section>
@@ -52,9 +52,8 @@
     <div class="wrap page narrow" id="done" hidden tabindex="-1"></div>
   </main>
   <footer class="foot">
-    <div class="trim" aria-hidden="true"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i><i class="p5"></i><i class="p6"></i><i class="p7"></i><i class="p8"></i><i class="p9"></i></div>
     <div class="wrap foot-in">
-      <p class="logo">G-Cutz Saloon</p>
+      <p class="logo">g-cutz saloon</p>
       <p><span data-shop="street">220 N Broad Street</span><br><span data-shop="city">Lansdale, PA</span></p>
       <p><a data-shop="phone"></a><br><a data-shop="email"></a></p>
       <p><a href="/owner">Owner sign in</a></p>

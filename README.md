@@ -43,13 +43,13 @@ Everything in this table is in `public/shop-config.js`, which both the pages and
 | Hourly rentals | 1 to 3 hours, since 4 hours costs less as a half day | Assumed |
 | How far ahead | 180 days | Assumed |
 
-Also check the "Here when you arrive" list in `public/index.html`. Products, prices and stock are samples. The images in `public/images` are 3D renders, not photos of the shop; replace them with photos of the same file name.
+Also check the "Here when you arrive" list in `public/index.html`. Products, prices and stock are samples. Product pictures are 3D renders; replace them with photos of the same file name in `public/images/products`. Shop pictures are the owner's photos, brightened, straightened and tidied up (rolled flooring, a flyer and loose mail were edited out).
 
 ## The look
 
-Each chair has its own pattern in `public/images/patterns` (`1.svg` to `9.svg`): block print, phulkari, papel picado, Talavera, seigaiha, window lattice, kente, quilt star and barber stripe. They are original drawings inspired by those traditions. The same pattern marks the chair on the home page and the booking board. Names are in `public/index.html`; colors are at the top of `public/assets/site.css`. The headline is the `<h1>` in `public/index.html`.
+Colors come from photos of the shop and sit at the top of `public/assets/site.css`. The headline is the `<h1>` in `public/index.html`. The faint hexagon lines (`public/images/hex.svg`) follow the shop's ceiling lights.
 
-The greeting strip uses tiny font files (`hello-*.woff2`) that contain only the letters shown. If you change a greeting, remove its `@font-face` line or make a new font file, or some letters may look different.
+The greetings line uses tiny font files (`hello-*.woff2`) that contain only the letters shown. If you change a greeting, remove its `@font-face` line or make a new font file, or some letters may look different.
 
 ## How double-booking is prevented
 
